@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="lt">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>CAT MATHS</title>
+<style>
+body{font-family:Arial;text-align:center;background:linear-gradient(135deg,pink,yellow,lightblue);}
+.card{background:white;padding:20px;border-radius:20px;max-width:400px;margin:50px auto;}
+input,textarea{width:90%;padding:10px;margin:5px;border-radius:10px;border:1px solid #ccc;}
+button{margin:5px;padding:10px 15px;border:none;border-radius:10px;background:orange;color:white;cursor:pointer;}
+</style>
+</head>
+<body>
+<h2>🐱 CAT MATHS</h2>
+<div class="card">
+<p id="task"></p>
+<input id="answer" placeholder="Atsakymas" />
+<textarea id="solution" placeholder="Sprendimo eiga"></textarea>
+<div>
+<button onclick="check()">Tikrinti</button>
+<button onclick="newTask()">Nauja</button>
+</div>
+<button onclick="toggle()">Parodyti sprendimą</button>
+<p id="result"></p>
+<pre id="steps" style="display:none"></pre>
+</div>
+
+<script src="app.js"></script>
+</body>
+</html>
